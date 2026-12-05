@@ -1,0 +1,4 @@
+baseURL = 'https://DylanCappsUKY.github.io/'
+locale = 'en-us'
+title = "Dylan Capps | Portfolio"
+theme = "blowfish"
